@@ -8,7 +8,7 @@ For more on contributing, check out [CONTRIBUTING.md](https://github.com/Frankan
 
 ---
 
-## 🧭 Table of Contents
+## Table of Contents
 - [User Guide](#user-guide)
 - [Developer Guide](#developer-guide)
 - [FAQ](#faq)
@@ -51,4 +51,4 @@ OpenMusic is licensed under the [MIT License](https://github.com/Frankanator8/op
 ## Contact
 
 Have questions or feedback?  
-Open an [issue](https://github.com/Frankanator8/openmusic/issues) or join the discussion on [Discussions](https://github.com/Frankanator8/openmusic/discussions).
+Open an [issue](https://github.com/Frankanator8/openmusic/issues) or contact me on discord (@frankanator.)
