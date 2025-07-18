@@ -58,4 +58,4 @@ class OpenMusicClient
         # Called after everything is loaded in
 ```
 ## OpenMusic
-To view this, go to [this page](https://github.com/Frankanator8/openmusic/wiki/docs/openmusic)
+To view this, go to [this page](https://github.com/Frankanator8/openmusic/wiki/opdocs)
