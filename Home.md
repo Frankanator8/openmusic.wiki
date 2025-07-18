@@ -2,8 +2,9 @@ Welcome to the official wiki for **OpenMusic** – an open-source, cross-platfor
 
 This wiki is designed help you understand how to use the project, as well as providing complete documentation for creating plugins.
 
-For help on installation and features, check out the [Readme](https://github.com/Frankanator8/openmusic/blob/main/README.md)
-For more on contributing, check out [CONTRIBUTING.md](https://github.com/Frankanator8/openmusic/blob/main/CONTRIBUTING.md)
+For help on installation and features, check out the [Readme](https://github.com/Frankanator8/openmusic/blob/main/README.md).
+
+For more on contributing, check out [CONTRIBUTING.md](https://github.com/Frankanator8/openmusic/blob/main/CONTRIBUTING.md).
 
 ---
 
@@ -16,7 +17,7 @@ For more on contributing, check out [CONTRIBUTING.md](https://github.com/Frankan
 
 ---
 
-## 📖 User Guide
+## User Guide
 
 Learn how to use OpenMusic:
 
@@ -26,7 +27,7 @@ Learn how to use OpenMusic:
 
 ---
 
-## 👨‍💻 Developer Guide
+## Developer Guide
 
 Want to create plugins?
 
@@ -35,19 +36,19 @@ Want to create plugins?
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 Find answers to common questions in the [FAQ](https://github.com/Frankanator8/openmusic/wiki/FAQ).
 
 ---
 
-## 📄 License
+## License
 
 OpenMusic is licensed under the [MIT License](https://github.com/Frankanator8/openmusic/blob/main/LICENSE).
 
 ---
 
-## 📬 Contact
+## Contact
 
 Have questions or feedback?  
 Open an [issue](https://github.com/Frankanator8/openmusic/issues) or join the discussion on [Discussions](https://github.com/Frankanator8/openmusic/discussions).
