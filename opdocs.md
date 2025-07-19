@@ -158,7 +158,7 @@ Checks that all folders have been created
 # Remaining GUI files
 The remaining GUI files aren't here yet, but you can look at the correct commit to see the files directly and use the comments to edit those GUI elements.
 
-0.1 - 
+0.1 - [565d002](https://github.com/Frankanator8/openmusic/commit/565d0028b61b3eaca1c67e15359d85476e597b95)
 
 
 
